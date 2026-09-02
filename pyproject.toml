@@ -9,8 +9,10 @@ packages=[{include = "chik_puzzles_py"}]
 [tool.poetry.dependencies]
 python = "^3.8"
 klvm-tools-rs = "^0.1.45"
+clvk-tools-rs = "^0.4.0"
 pytest = "^8.3.3"
 klvm-rs = "^0.2.3"
+clvk-rs = "^0.16.0"
 
 [build-system]
 requires = ["poetry-core"]
