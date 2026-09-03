@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "chik_puzzles_py"
-version = "0.20.4-rc1"
+version = "0.20.4"
 authors = ["Matt Howard <matt@chiknetwork.com>"]
 description = "A collection of the currently deployed ChikLisp puzzles."
 readme = "README.md"
