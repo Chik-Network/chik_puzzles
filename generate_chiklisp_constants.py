@@ -1,8 +1,8 @@
 # This is the file that should be run to generate the Rust and Python files with the loaded Chiklisp constants.
 
 import os
-from klvm_tools_rs import compile_klvm
-from chik_puzzles_py.manage_klvm import generate_hash_bytes
+from clvk_tools_rs import compile_clvk
+from chik_puzzles_py.manage_clvk import generate_hash_bytes
 
 # This is the master list of puzzles to be exported.
 # When a new puzzle is added, it should be added to this list.
@@ -520,7 +520,7 @@ with open(rust_dest_path, "w") as rust_file, open(python_dest_path, "w") as pyth
             # Check if the source code matches the committed compiled hex
             source_code_path = os.path.join(here, file_path[2:-4])
             source_code_dir = os.path.dirname(os.path.join(here, file_path))
-            compile_klvm(
+            compile_clvk(
                 input_path=source_code_path,
                 output_path=temp_file,
                 search_paths=[

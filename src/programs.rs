@@ -500,7 +500,7 @@ pub const EVERYTHING_WITH_SINGLETON_HASH: [u8; 32] =
     hex!("0876da2005fe6262d4504c27a1b6379227aba8adbbad3758cb0e329a4e74c6cc");
 
 /// ```text
-/// ; This is a TAIL for use with cat.klvm.
+/// ; This is a TAIL for use with cat.clvk.
 /// ;
 /// ; This checker allows new CATs to be created if they have a particular coin id as parent
 /// ;
@@ -548,7 +548,7 @@ pub const GENESIS_BY_COIN_ID_OR_SINGLETON_HASH: [u8; 32] =
     hex!("40170305e3a71c3e7523f37fbcfc3188f9f949da0818a6331f28251e76e8c56f");
 
 /// ```text
-/// ; This is a TAIL for use with cat.klvm.
+/// ; This is a TAIL for use with cat.clvk.
 /// ;
 /// ; This checker allows new CATs to be created if they have a particular coin id as parent
 /// ;
@@ -5750,11 +5750,11 @@ pub const POOL_WAITINGROOM_INNERPUZ_HASH: [u8; 32] =
 ///   )
 ///
 ///   ; Note that we reject any serialized atom here with more than 3 bytes of
-///   ; encoded length prefix, even though the Rust and Python KLVM interpreters
+///   ; encoded length prefix, even though the Rust and Python CLVK interpreters
 ///   ; and deserializers support more.
 ///   ; This allows 5 + 8 = 13 bits = 8191-byte atoms
 ///   ; Also note that this does not limit intermediate atom length. Those limits
-///   ; are implemented in the klvm interpreters theselves
+///   ; are implemented in the clvk interpreters theselves
 ///   (defun-inline get_bitcount (input_bits input_file)
 ///     (if (>s input_bits MAX_TWO_BYTE)
 ///         (if (>s input_bits MAX_THREE_BYTE)
